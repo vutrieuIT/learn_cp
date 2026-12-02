@@ -58,12 +58,12 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 - [x] [1619 – Restaurant Customers](https://cses.fi/problemset/task/1619)
 - [x] [1629 – Movie Festival](https://cses.fi/problemset/task/1629)
 - [x] [1640 – Sum of Two Values](https://cses.fi/problemset/task/1640)
-- [ ] [1074 – Stick Lengths](https://cses.fi/problemset/task/1074)
-- [ ] [2183 – Missing Coin Sum](https://cses.fi/problemset/task/2183)
-- [ ] [1164 – Room Allocation](https://cses.fi/problemset/task/1164)
-- [ ] [1620 – Factory Machines](https://cses.fi/problemset/task/1620)
-- [ ] [1085 – Array Division](https://cses.fi/problemset/task/1085)
-- [ ] [1630 – Tasks and Deadlines](https://cses.fi/problemset/task/1630)
+- [x] [1074 – Stick Lengths](https://cses.fi/problemset/task/1074)
+- [x] [2183 – Missing Coin Sum](https://cses.fi/problemset/task/2183)
+- [x] [1164 – Room Allocation](https://cses.fi/problemset/task/1164)
+- [x] [1620 – Factory Machines](https://cses.fi/problemset/task/1620)
+- [x] [1085 – Array Division](https://cses.fi/problemset/task/1085)
+- [x] [1630 – Tasks and Deadlines](https://cses.fi/problemset/task/1630)
 
 #### Tuần 2 – Two pointers / prefix sum
 
