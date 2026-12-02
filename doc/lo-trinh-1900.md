@@ -67,7 +67,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 
 #### Tuần 2 – Two pointers / prefix sum
 
-- [ ] [1643 – Maximum Subarray Sum](https://cses.fi/problemset/task/1643)
+- [x] [1643 – Maximum Subarray Sum](https://cses.fi/problemset/task/1643)
 - [x] [1660 – Subarray Sums I](https://cses.fi/problemset/task/1660)
 - [ ] [1661 – Subarray Sums II](https://cses.fi/problemset/task/1661)
 - [ ] [1662 – Subarray Divisibility](https://cses.fi/problemset/task/1662)
