@@ -69,8 +69,8 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 
 - [x] [1643 – Maximum Subarray Sum](https://cses.fi/problemset/task/1643)
 - [x] [1660 – Subarray Sums I](https://cses.fi/problemset/task/1660)
-- [ ] [1661 – Subarray Sums II](https://cses.fi/problemset/task/1661)
-- [ ] [1662 – Subarray Divisibility](https://cses.fi/problemset/task/1662)
+- [x] [1661 – Subarray Sums II](https://cses.fi/problemset/task/1661)
+- [x] [1662 – Subarray Divisibility](https://cses.fi/problemset/task/1662)
 - [ ] [1641 – Sum of Three Values](https://cses.fi/problemset/task/1641)
 - [ ] [1645 – Nearest Smaller Values](https://cses.fi/problemset/task/1645)
 

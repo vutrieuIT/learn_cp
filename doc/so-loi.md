@@ -117,3 +117,26 @@ Lỗi của tôi: two pointers tìm thấy cặp nhưng quên break → in nhi�
 Bài học: bài "tìm 1 đáp án bất kỳ" → tìm thấy là in + break/return ngay;
          có biến cờ found để in IMPOSSIBLE khi không thấy
 ```
+
+## 02/12/2026 – CSES 1661 Subarray Sums II
+
+```
+Bài: 1661 – Subarray Sums II
+Lỗi của tôi: map<int, int> lưu prefix sum → prefix tới 2e5·1e9 = 2e14 tràn key int
+Bài học: key của map/set là prefix sum → map<ll, ...>; mọi biến "tổng" đều ll,
+         kể cả key và kiểu trả về
+```
+
+## 02/12/2026 – CSES 1662 Subarray Divisibility
+
+```
+Bài: 1662 – Subarray Divisibility (AC sau nhiều lần nộp)
+Lỗi của tôi:
+  1. sum % n với sum âm cho số dư âm → dư i và i − n bị đếm như 2 lớp khác nhau
+  2. sửa thành (sum + n) % n → vẫn sai vì |sum| có thể ≫ n, cộng n một lần không đủ
+  3. TLE vì quên xóa cerr — LẦN THỨ 2 (lần 1: 2292E ngày 29/11)
+  4. quên m[0] = 1 (prefix rỗng P[0]) → thiếu mọi đoạn bắt đầu từ đầu mảng
+Bài học: số dư chuẩn hoá luôn viết ((x % m) + m) % m — % TRƯỚC rồi mới + m;
+         đếm cặp prefix → LUÔN đưa P[0] = 0 vào trước vòng lặp (đoạn [1..r]);
+         cerr phải bọc sẵn trong macro debug tắt khi ONLINE_JUDGE, không dựa vào trí nhớ
+```
