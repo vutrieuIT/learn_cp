@@ -1,0 +1,119 @@
+# Sổ lỗi
+
+> Mỗi **thứ 5** đọc lại toàn bộ. Ghi theo dạng **dấu hiệu → kết luận** để lần sau nhận ra ngay trong contest.
+
+---
+
+## Thói quen contest (đọc trước mỗi lần thi)
+
+- **KHÔNG nộp khi chưa chạy hết test mẫu** và so với output mẫu. (27/11: 2 lần WA test 1 → mất ~20' phạt)
+- Tích có thể > 2·10⁹ → `1LL * a * b` hoặc khai báo `ll` ngay từ lúc đọc input.
+- Trước khi nộp, thử tay **n = 1, 2** và chạy qua vòng lặp xem có chạy không.
+- Có ý tưởng nhưng chưa chắc → **tối đa 5'**: thử ví dụ nhỏ, khớp thì code luôn. Chứng minh kỹ để dành lúc upsolve.
+- Chứng minh bất đẳng thức → **thay số nhỏ kiểm tra dấu trước**.
+- Trước khi nộp: **xóa/comment hết `cerr`** (hoặc bọc trong `#ifndef ONLINE_JUDGE`). (29/11: TLE vì quên debug)
+- Binary search: **luôn dùng `while (r - l > 1)`** (xem mục Kiến thức rút ra). Khởi tạo `l`, `r` là 2 lính canh chắc chắn ở 2 phía.
+- Trong `check` có cộng dồn n số hạng → **dừng sớm khi đã đủ**, hoặc kiểm tra max(số hạng) × n < 9·10¹⁸.
+
+---
+
+## 27/11/2026 (upsolve 28/11) – Codeforces Round 1138 (Div. 3) – contest 2292
+
+Kết quả: A, B, C, D (AC lúc 9' / 25' / 64' / 112'), hạng 2864, rating 1434 → 1395 (−39).
+Vấn đề chính: **tốc độ** (C ~40', D ~48') và **2 lần WA test 1**.
+
+```
+Bài: 2292B – Grapefruit Juice
+Lỗi của tôi: (i/k)*p là int*int → tràn TRƯỚC khi gán vào ll → WA test 1
+Bài học: ll x = ... + 1LL * (i/k) * p; tích có thể > 2e9 → ll ngay từ input
+```
+
+```
+Bài: 2292C – Finding Shapes in the Clouds
+Lỗi của tôi: thiếu case cơ bản; n = 2 thì vòng for(i = 1; i+1 < n) rỗng
+             → fail giữ mặc định true → luôn in NO → WA test 1
+Bài học: biến cờ có giá trị mặc định → kiểm tra khi vòng lặp không chạy lần nào;
+         thử tay n = 1, 2 trước khi nộp
+```
+
+```
+Bài: 2292E – (upsolve)
+Ý chính: k lần khen chia r lượt thành k+1 đoạn; A leo 2^r − 1 mỗi đoạn
+         → chia đều (mỗi đoạn ⌊r/(k+1)⌋ hoặc ⌈r/(k+1)⌉) để A leo ít nhất;
+         binary search trên số lượt r
+Dấu hiệu nhận ra: tổng cố định + chi phí 2^x (hàm lồi) → chia đều là tối ưu
+Lỗi của tôi: lật chiều bất đẳng thức khi chứng minh exchange argument;
+             chứng minh quá lâu trong contest
+Bài học: 2^(a+b) − 2^a − 2^b + 1 = (2^a − 1)(2^b − 1) ≥ 0;
+         thay q = 2 kiểm tra dấu trước khi chứng minh;
+         trong contest chỉ cần trực giác "lồi → chia đều" + thử số nhỏ
+
+Lỗi khi code (upsolve 29/11):
+  1. bin_pow viết `res * base;` thay vì `res *= base;` → res luôn = 1
+     (biểu thức không gán, g++ -Wall báo "statement has no effect")
+  2. while (l < r) với l = mid nhưng mid = l + (r - l) / 2 → lặp vô hạn
+  3. TLE submit #1 vì quên xóa cerr debug
+Bài học: bật -Wall -Wextra khi biên dịch; binary search: l = mid ⇒ mid làm tròn lên;
+         grep "cerr" trước khi nộp
+```
+
+```
+Bài: CSES 1620 – Factory Machines (kata 02, 29/11)
+Lỗi của tôi: r = 1e18, check cộng cnt += time / x cho n = 2e5 máy
+             → cnt ≈ 1e23 tràn ll → âm → check sai → WA
+Dấu hiệu nhận ra: r rất lớn + check cộng dồn n số hạng
+Bài học: dừng sớm `if (cnt >= t) return true;` trong vòng lặp,
+         hoặc r = min_k * t (chặn chặt)
+```
+
+```
+Bài: CSES 1079 – Binomial Coefficients (kata 07, 29/11)
+Lỗi của tôi: inv[MAXN-1] = power(MAXN-1, MOD-2)  → nghịch đảo của SỐ MAX
+             đúng phải là power(fact[MAXN-1], MOD-2) → nghịch đảo của MAX!
+             → điểm xuất phát sai → cả mảng inv sai → mọi C(a, b) sai
+Dấu hiệu nhận ra: inv[] trong nCr là nghịch đảo GIAI THỪA, không phải nghịch đảo số
+Bài học: inv[i-1] = inv[i] * i chỉ đúng khi inv[MAX] = 1/MAX!;
+         tiền xử lý đặt ngoài solve() (nhiều test → tính lại 1e6 lần → TLE)
+```
+
+```
+Bài: CSES 1091 – Concert Tickets (30/11)
+Lỗi của tôi: upper_bound trả về begin() (không có vé ≤ x) → vẫn giữ it = begin,
+             in -1 đúng nhưng vẫn ms.erase(it) → mất vé rẻ nhất → khách sau sai
+Dấu hiệu nhận ra: nhánh "thất bại" in kết quả nhưng code phía sau vẫn chạy
+Bài học: gặp trường hợp thất bại → in rồi `continue` NGAY;
+         "phần tử lớn nhất ≤ x" = upper_bound rồi --it, kiểm tra it == begin() TRƯỚC khi lùi
+```
+
+---
+
+## Kiến thức rút ra
+
+**Hàm lồi** – bước tăng f(x+1) − f(x) không giảm (bảng ∪).
+- Ví dụ: x², 2^x, C(x,2), |x − a|, x·log x; tổng các hàm lồi vẫn lồi.
+- Tổng Σrᵢ cố định → Σf(rᵢ) **nhỏ nhất khi chia đều** (lệch ≤ 1), lớn nhất khi dồn vào một chỗ.
+- Hàm lõm (√x, log x) thì ngược lại: chia đều cho tổng **lớn nhất**.
+- Tìm min của f lồi → ternary search / binary search trên dấu f(x+1) − f(x). Ví dụ CSES 1074 – Stick Lengths (trung vị).
+- Kiểm tra nhanh: tính f tại 4–5 điểm liên tiếp, xem bước tăng.
+
+**Binary search – khung duy nhất: `while (r - l > 1)`**
+- Bất biến: `l` và `r` luôn ở 2 phía khác nhau, không bao giờ `check` chính chúng → `l < mid < r`, làm tròn kiểu nào cũng được, không lặp vô hạn.
+
+| | min thỏa (F F F T T T) | max thỏa (T T T F F F) |
+|---|---|---|
+| khởi tạo | `l` chắc chắn sai, `r` chắc chắn đúng | `l` chắc chắn đúng, `r` chắc chắn sai |
+| `check(mid)` đúng | `r = mid` | `l = mid` |
+| `check(mid)` sai | `l = mid` | `r = mid` |
+| in ra | `r` | `l` |
+
+- Đáp án có thể không tồn tại → chọn lính canh ngoài miền (vd `r` = chặn trên + 1); ra khỏi vòng lặp mà vẫn bằng lính canh → không có đáp án.
+- Kiểu `while (l < r)` chỉ cần đọc hiểu (khi đọc editorial): `l = mid` thì `mid` làm tròn lên, `r = mid` thì làm tròn xuống.
+
+## 01/12/2026 – CSES 1640 Sum of Two Values
+
+```
+Bài: 1640 – Sum of Two Values
+Lỗi của tôi: two pointers tìm thấy cặp nhưng quên break → in nhiều cặp / sai output → WA (AC lần 2)
+Bài học: bài "tìm 1 đáp án bất kỳ" → tìm thấy là in + break/return ngay;
+         có biến cờ found để in IMPOSSIBLE khi không thấy
+```
