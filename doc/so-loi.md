@@ -140,3 +140,20 @@ Bài học: số dư chuẩn hoá luôn viết ((x % m) + m) % m — % TRƯỚC 
          đếm cặp prefix → LUÔN đưa P[0] = 0 vào trước vòng lặp (đoạn [1..r]);
          cerr phải bọc sẵn trong macro debug tắt khi ONLINE_JUDGE, không dựa vào trí nhớ
 ```
+
+## 03/12/2026 – CSES 1641 Sum of Three Values
+
+```
+Bài: 1641 – Sum of Three Values (TLE → WA → AC bằng two pointers)
+Lỗi của tôi:
+  1. unordered_map tra bằng m[miss] trong vòng O(n²) → operator[] chèn key rỗng
+     cho mọi miss không có → map phình ~1e7 phần tử, rehash liên tục → TLE
+  2. unordered_map dính test chống hash (hash(x) = x, số bucket đoán được) → TLE
+  3. lower_bound trên vector<pair> với khoá {miss, INT_MAX} → bỏ qua cả nhóm
+     first == miss (vì {miss, idx} < {miss, INT_MAX}) → WA
+  4. (tiềm ẩn, AC may mắn) int s = a[l] + a[r] với a ≤ 1e9 → tổng tới 2e9 tràn int
+Bài học: chỉ tra cứu thì dùng find/count, KHÔNG dùng m[key];
+         unordered_map trên CF/CSES → custom hash (splitmix64) hoặc thay bằng sort + tìm kiếm;
+         tìm theo first trên vector<pair>: lower đi với INT_MIN, upper đi với INT_MAX;
+         cộng 2 giá trị ≤ 1e9 → ll trước khi cộng
+```

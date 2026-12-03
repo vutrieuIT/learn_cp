@@ -3,8 +3,8 @@
 > **Kata luyện tay, bài mới luyện đầu, sổ lỗi nối hai thứ lại.**
 > File này chỉ dành cho phần *tay*: gõ đúng, gõ nhanh, không cần nghĩ. Phần tư duy xem `tu-duy-giai-bai.md`.
 
-- 30 kata, mỗi kata gắn với **1 bài CSES để nộp kiểm tra** (trừ kata 01).
-- Code mẫu nằm ở `kata/ref/`. Cả 30 file đã được biên dịch và chạy đúng với test mẫu trên CSES; các kata 15, 18, 19, 22, 23, 27 còn được thử thêm 300 test ngẫu nhiên, so với lời giải trâu.
+- 31 kata, mỗi kata gắn với **1 bài CSES để nộp kiểm tra** (trừ kata 01).
+- Code mẫu nằm ở `kata/ref/`. Cả 31 file đã được biên dịch và chạy đúng với test mẫu trên CSES; các kata 15, 18, 19, 22, 23, 27 còn được thử thêm 300 test ngẫu nhiên, so với lời giải trâu.
 - **Chỉ mở code mẫu sau khi đã tự gõ xong**, hoặc khi học kata lần đầu.
 
 ---
@@ -54,6 +54,7 @@ Thời gian mục tiêu tính **từ file trống đến lúc nộp**, đối v�
 | 06 | Deque đơn điệu (min cửa sổ) | [CSES 3221 – Sliding Window Minimum](https://cses.fi/problemset/task/3221) | 5' | `06-monotonic-deque.cpp` | điều kiện bỏ phần tử đầu |
 | 07 | Lũy thừa nhanh, nghịch đảo, nCr | [CSES 1079 – Binomial Coefficients](https://cses.fi/problemset/task/1079) | 5' | `07-modint-ncr.cpp` | tính `inv` ngược từ `fact[MAX]` |
 | 08 | Sàng SPF, phân tích thừa số | [CSES 1713 – Counting Divisors](https://cses.fi/problemset/task/1713) | 4' | `08-sieve-spf.cpp` | quên `x > 1` khi dừng |
+| 31 | Custom hash cho `unordered_map` | [CSES 1640 – Sum of Two Values](https://cses.fi/problemset/task/1640) | 3' | `31-custom-hash.cpp` | quên `static` cho R; tra bằng `m[k]` thay vì `find` |
 
 ### Nhóm B – đồ thị, cây, cấu trúc dữ liệu cơ bản (học tuần 3–4)
 
@@ -118,6 +119,7 @@ Chép bảng này ra giấy hoặc Excel. Mỗi lần kata, ghi ngày và kết 
 | 07 | 2 | 29/11 ✓ (học) | 30/11 ✓ ≤4' | | | | 03/12 |
 | 03 | 2 | 30/11 ✓ (học) | 01/12 ✓ | | | | 04/12 |
 | 04 | 1 | 02/12 ✓ (học) | | | | | 03/12 |
+| 31 | 0 | | | | | | 03/12 (học) |
 | … | | | | | | | |
 
 ---

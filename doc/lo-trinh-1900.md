@@ -71,7 +71,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 - [x] [1660 – Subarray Sums I](https://cses.fi/problemset/task/1660)
 - [x] [1661 – Subarray Sums II](https://cses.fi/problemset/task/1661)
 - [x] [1662 – Subarray Divisibility](https://cses.fi/problemset/task/1662)
-- [ ] [1641 – Sum of Three Values](https://cses.fi/problemset/task/1641)
+- [x] [1641 – Sum of Three Values](https://cses.fi/problemset/task/1641)
 - [ ] [1645 – Nearest Smaller Values](https://cses.fi/problemset/task/1645)
 
 #### Tuần 3 – Dynamic Programming
@@ -452,6 +452,7 @@ Toàn bộ là Div.2 và Educational gần đây (không trùng các bài ở m�
 - [ ] Fenwick tree (BIT)
 - [ ] Segment tree (point update, range query); lazy để sau
 - [ ] Binary lifting / LCA
+- [x] Custom hash cho `unordered_map` (R ngẫu nhiên từ `chrono`) – `kata/ref/31-custom-hash.cpp`
 
 ---
 

@@ -1,24 +1,18 @@
-https://cses.fi/problemset/task/1629
-### đề
-1. cho n bộ phim
-2. bắt đầu từ s => e
-3. tính cách xem được nhiều phim nhất
+https://cses.fi/problemset/task/1661
 
-- giới hạn
-    - $1 \le n \le 2 \cdot 10^5$
-    - $1 \le a < b \le 10^9$
+đề
+0. cho dãy dài n
+1. đến$\sum_{i=l}^r a_i = x$
 
-### phân tích
-1. sort theo độ dài phim
-    -  counter-example
-        - {1,5}, {4,7}, {6, 10}
-        - kq = 2
-        - theo độ dài 1
-2. sort theo thời điểm kết thúc phim
-    - counter-example: không thấy
-    - proof
-        - giả sử có kết quả khả dĩ: 
-            - $a_1 = \{s_1, e_1\}, a_2 = \{s_2, e_2\}, e_1 \lt s_2$
-            - $a_3 = \{s_3, e_3\}, s_1 \lt e_3 \lt e_1$
-            - thay $a_3\ cho\ a_1$ => kq không tệ đi
-            - => quy nạp => sort theo kết thúc phim là đúng
+giới hạn
+$n \le 10^5$
+$-10^9 \le x, a_i \le 10^9$
+
+
+phân tích
+1. nhận thấy
+    - $\sum_{i=l}^r a_i \% n = 0$ <=> $(\sum_{i=1}^r a_i - \sum_{i=1}^{l-1} a_i) \% n = 0$
+    - cố định r, đếm số $0 \le l < r, \sum_{i=1}^{l} a_i$ thỏa là được
+    - O(NlogN) => map/unorder_map
+    - note: chú ý khởi tạo trước 1 đoạn rỗng có dư với n = 0
+2. bug: chú ý khi chia mod cho số âm, cần cộng với MOD để triệt tiêu
