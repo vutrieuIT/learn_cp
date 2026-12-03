@@ -157,3 +157,13 @@ Bài học: chỉ tra cứu thì dùng find/count, KHÔNG dùng m[key];
          tìm theo first trên vector<pair>: lower đi với INT_MIN, upper đi với INT_MAX;
          cộng 2 giá trị ≤ 1e9 → ll trước khi cộng
 ```
+
+## 03/12/2026 – CSES 1645 Nearest Smaller Values
+
+```
+Bài: 1645 – Nearest Smaller Values (AC, lỗi tiềm ẩn)
+Lỗi của tôi: sentinel stk.push({-INFINITY, 0}) với pair<int,int> → INFINITY là float,
+             ép -inf sang int là UB (x86 ra INT_MIN nên AC may mắn)
+Bài học: sentinel cho int dùng INT_MIN/INT_MAX hoặc giá trị ngoài miền đề (a ≥ 1 → 0);
+         không dùng INFINITY (float) cho kiểu nguyên
+```

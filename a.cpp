@@ -19,30 +19,16 @@ typedef tuple<int, int, int> ti;
 #endif
  
 void solve() {
-    int n, x;
-    cin >> n >> x;
-    vector<pii> a(n);
-    for(int i = 0; i < n; i++) {
-        cin >> a[i].first;
-        a[i].second = i + 1;
+    int n;
+    cin >> n;
+    stack<pii> stk;
+    stk.push({0, 0}); // sentinel: a_i >= 1
+    for(int i = 1; i <= n; i++) {
+        int x; cin >> x;
+        while(stk.top().first >= x) stk.pop();
+        cout << stk.top().second << ' ';
+        stk.push({x, i});
     }
-    sort(a.begin(), a.end());
-    for(int i = 0; i < n; i++) {
-        int need = x - a[i].first;
-        if (need <= 0) break; // x - a[i] <= 0 => x - a[i+1] <=0
-        int l = 0, r = n - 1;
-        while(l < r) {
-            int s = a[l].first + a[r].first;
-            if (s == need && a[l].second != a[i].second && a[r].second != a[i].second) {
-                cout << a[i].second << ' ';
-                cout << a[l].second << ' ';
-                cout << a[r].second << ' ';
-                return;
-            } else if (s > need) r--;
-            else l++;
-        } 
-    }
-    cout << "IMPOSSIBLE";
  
 }
  
@@ -61,4 +47,4 @@ int main() {
     return 0;
 }
  
-// https://cses.fi/problemset/task/1641
+// https://cses.fi/problemset/task/1645

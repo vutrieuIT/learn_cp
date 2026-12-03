@@ -72,7 +72,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 - [x] [1661 – Subarray Sums II](https://cses.fi/problemset/task/1661)
 - [x] [1662 – Subarray Divisibility](https://cses.fi/problemset/task/1662)
 - [x] [1641 – Sum of Three Values](https://cses.fi/problemset/task/1641)
-- [ ] [1645 – Nearest Smaller Values](https://cses.fi/problemset/task/1645)
+- [x] [1645 – Nearest Smaller Values](https://cses.fi/problemset/task/1645)
 
 #### Tuần 3 – Dynamic Programming
 

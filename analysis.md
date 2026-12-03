@@ -1,18 +1,19 @@
-https://cses.fi/problemset/task/1661
+https://cses.fi/problemset/task/1645
 
 đề
-0. cho dãy dài n
-1. đến$\sum_{i=l}^r a_i = x$
-
-giới hạn
-$n \le 10^5$
-$-10^9 \le x, a_i \le 10^9$
+1. dãy dài n
+2. tìm vị trí số nhỏ hơn gần nhất bên trái
 
 
 phân tích
-1. nhận thấy
-    - $\sum_{i=l}^r a_i \% n = 0$ <=> $(\sum_{i=1}^r a_i - \sum_{i=1}^{l-1} a_i) \% n = 0$
-    - cố định r, đếm số $0 \le l < r, \sum_{i=1}^{l} a_i$ thỏa là được
-    - O(NlogN) => map/unorder_map
-    - note: chú ý khởi tạo trước 1 đoạn rỗng có dư với n = 0
-2. bug: chú ý khi chia mod cho số âm, cần cộng với MOD để triệt tiêu
+1. dùng stack
+    - proof
+        - while stk.top() >= i
+            - stk.pop()
+        - stk.top() < i
+            - kq = stk.top()
+            - stk.insert({i, idx})
+        - cấu hình stack: $t_0 \lt t_1 \lt t_2 ... \lt t_{top}, t_0 = (-inf, 0)$
+            - nếu $a_i < t_1.val$ kq là 0
+            - nếu $a_i > t_{top}.val$ kq là $t_{top}.idx$
+            - nếu $t_k.val \lt a_i \le t_{k+1}.val$ thuật toán trên vẫn tìm đúng
