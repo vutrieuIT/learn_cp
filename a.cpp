@@ -18,31 +18,43 @@ typedef tuple<int, int, int> ti;
 #define dbg(x) 
 #endif
 
-// KATA 02
+// https://codeforces.com/problemset/problem/1872/E
 void solve() {
-    int n, t; cin >> n >> t;
+    int n; cin >> n;
     vi a(n);
-    for(int& k : a) cin >> k;
-    auto check = [&](ll time) {
-        ll cnt = 0;
-        for(int& k : a) {
-            cnt += time / k;
-            if (cnt >= t) return true;
+    for(int& x: a) cin >> x;
+    string s;
+    cin >> s;
+    vector<vi> pref(n+1, vi(32, 0));
+    int xor1 = 0, xor0 = 0;
+    for(int i = 1; i <= n; i++) {
+        for(int j = 0; j < 32; j++) {
+            pref[i][j] = pref[i - 1][j] + ((a[i-1] >> j) & 1);
         }
-        dbg(cnt);
-        dbg(time);
-        return false;
-    };
-    ll l = 0, r = 1ll * *min_element(a.begin(),a.end()) * t;
-    while(r-l>1){
-        ll m = l + (r-l)/2;
-        if(check(m)) {
-            r = m;
+        if (s[i-1] == '1') xor1 ^= a[i-1];
+        else xor0 ^= a[i-1];
+        // dbg(xor0);
+        // dbg(xor1);
+    } 
+    int q; cin >> q;
+    while(q--) {
+        int type; cin >> type;
+        if (type == 1) {
+            int l, r; cin >> l >> r;
+            for(int j = 0; j < 32; j++) {
+                int x = pref[r][j] - pref[l-1][j];
+                if (x & 1) {
+                    xor1 ^= (1 << j);
+                    xor0 ^= (1 << j);
+                } 
+            }
         } else {
-            l = m;
+            int k; cin >> k;
+            if(k) cout << xor1 << ' ';
+            else cout << xor0 << ' ';
         }
     }
-    cout << r;
+    cout << endl;
 }
  
 int main() {
@@ -53,7 +65,7 @@ int main() {
     freopen("./output.txt", "w", stdout);
 #endif
     int test = 1;
-    // cin >> test;
+    cin >> test;
     while(test--) {
         solve();
     }
