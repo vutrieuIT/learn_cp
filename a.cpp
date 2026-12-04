@@ -18,43 +18,18 @@ typedef tuple<int, int, int> ti;
 #define dbg(x) 
 #endif
 
-// KATA 07
-const int MAX_N = 1e6+5;
-ll fact[MAX_N], inv[MAX_N];
-ll power(ll b, ll p) {
-    ll res = 1;
-    b = b % MOD;
-    while (p > 0)
-    {
-        if(p&1)res = res * b % MOD;
-        b = b * b % MOD;
-        p >>= 1;
-    }
-    return res;
-}
-ll C(int n, int k) {
-    if (k < 0 || k > n) return 0;
-    dbg(n);
-    dbg(k);
-    dbg(fact[n]);
-    dbg(fact[k]);
-    return fact[n] * inv[k] % MOD * inv[n-k] % MOD;
-}
+// KATA 04
 void solve() {
-    fact[0] = 1;
-    for(int i = 1; i < MAX_N; i++) {
-        fact[i] = fact[i - 1] * i % MOD;
+    int n, x; cin >> n >> x;
+    vi a(n);
+    for(int& k : a) cin >> k;
+    ll cnt = 0, sum = 0;
+    for(int l = 0, r = 0; r < n; r++) {
+        sum += a[r];
+        while(sum > x) sum -= a[l++];
+        if(sum == x) cnt++;
     }
-    inv[MAX_N-1] = power(fact[MAX_N-1], MOD - 2); // bug power(fact[MAX_N-1] - 1, MOD - 2);
-    for(int i = MAX_N - 1; i > 0; i--) {
-        inv[i - 1] = inv[i] * i % MOD;
-    }
-    int q; cin >> q;
-    while(q--) {
-        int x, y;
-        cin >> x >> y;
-        cout << C(x, y) << endl;
-    }
+    cout << cnt;
 }
  
 int main() {
