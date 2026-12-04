@@ -179,3 +179,13 @@ Bài học: (T)(a) / b * c → cast chỉ ôm (a); muốn cast cả biểu thứ
          custom hash vẫn TLE → in K ra kiểm tra, hash suy biến còn tệ hơn std::hash;
          an toàn nhất: R = rng(), K = rng() | 1 với mt19937_64 static
 ```
+
+## 04/12/2026 – Kata 07 modint / nCr
+
+```
+Bài: Kata 07 – nCr (trượt: sai trong lúc gõ, 4')
+Lỗi của tôi: inv[MAX-1] = power(fact[MAX-1] - 1, MOD - 2) → trừ 1 thừa
+             (nhầm với số mũ MOD - 2), mọi inv sai dây chuyền
+Bài học: nghịch đảo Fermat: inv(a) = a^(MOD-2) → chỉ số MŨ trừ 2, cơ số giữ nguyên;
+         test nhanh C(5,3) = 10 trước khi nộp
+```

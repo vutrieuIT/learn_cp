@@ -52,7 +52,7 @@ Thời gian mục tiêu tính **từ file trống đến lúc nộp**, đối v�
 | 04 | Two pointers | [CSES 1660 – Subarray Sums I](https://cses.fi/problemset/task/1660) | 3' | `04-two-pointers.cpp` | chỉ đúng khi mọi phần tử > 0 |
 | 05 | Stack đơn điệu | [CSES 1645 – Nearest Smaller Values](https://cses.fi/problemset/task/1645) | 3' | `05-monotonic-stack.cpp` | `>=` hay `>` khi pop |
 | 06 | Deque đơn điệu (min cửa sổ) | [CSES 3221 – Sliding Window Minimum](https://cses.fi/problemset/task/3221) | 5' | `06-monotonic-deque.cpp` | điều kiện bỏ phần tử đầu |
-| 07 | Lũy thừa nhanh, nghịch đảo, nCr | [CSES 1079 – Binomial Coefficients](https://cses.fi/problemset/task/1079) | 5' | `07-modint-ncr.cpp` | tính `inv` ngược từ `fact[MAX]` |
+| 07 | Lũy thừa nhanh, nghịch đảo, nCr | [CSES 1079 – Binomial Coefficients](https://cses.fi/problemset/task/1079) | 5' | `07-modint-ncr.cpp` | tính `inv` ngược từ `fact[MAX]`; `power(fact[MAX-1], MOD-2)`, KHÔNG trừ 1 |
 | 08 | Sàng SPF, phân tích thừa số | [CSES 1713 – Counting Divisors](https://cses.fi/problemset/task/1713) | 4' | `08-sieve-spf.cpp` | quên `x > 1` khi dừng |
 | 31 | Custom hash cho `unordered_map` | [CSES 1640 – Sum of Two Values](https://cses.fi/problemset/task/1640) | 3' | `31-custom-hash.cpp` | quên `static` cho R; tra bằng `m[k]` thay vì `find`; cast `(T)(a)/b*c` làm K = 0 |
 
@@ -116,7 +116,7 @@ Chép bảng này ra giấy hoặc Excel. Mỗi lần kata, ghi ngày và kết 
 |---|---|---|---|---|---|---|---|
 | 01 | 2 | 30/11 ✓ (học) | 02/12 ✓ | | | | 05/12 |
 | 02 | 2 | 29/11 ✓ (học) | 30/11 ✓ 4' | | | | 03/12 |
-| 07 | 2 | 29/11 ✓ (học) | 30/11 ✓ ≤4' | | | | 03/12 |
+| 07 | 1 | 29/11 ✓ (học) | 30/11 ✓ ≤4' | 04/12 ✗ 4' (power(fact-1)) | | | 05/12 |
 | 03 | 2 | 30/11 ✓ (học) | 01/12 ✓ | | | | 04/12 |
 | 04 | 1 | 02/12 ✓ (học) | | | | | 03/12 |
 | 31 | 1 | 04/12 ✓ (học) | | | | | 05/12 |
