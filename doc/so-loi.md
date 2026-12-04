@@ -167,3 +167,15 @@ Lỗi của tôi: sentinel stk.push({-INFINITY, 0}) với pair<int,int> → INFI
 Bài học: sentinel cho int dùng INT_MIN/INT_MAX hoặc giá trị ngoài miền đề (a ≥ 1 → 0);
          không dùng INFINITY (float) cho kiểu nguyên
 ```
+
+## 04/12/2026 – Kata 31 Custom hash (làm lại 1641 bằng unordered_map)
+
+```
+Bài: 1641 – Sum of Three Values (TLE, fail nhiều hơn khi chưa có chash)
+Lỗi của tôi: K = (uint64_t)(sqrtl(5.0) - 1) / 2 * powl(2, 64)
+             → cast chỉ áp vào (sqrtl(5)-1) = 1, rồi 1/2 chia nguyên = 0 → K = 0
+             → mọi key hash = 0, dồn vào một bucket → find O(n) → TLE
+Bài học: (T)(a) / b * c → cast chỉ ôm (a); muốn cast cả biểu thức thì (T)( ... );
+         custom hash vẫn TLE → in K ra kiểm tra, hash suy biến còn tệ hơn std::hash;
+         an toàn nhất: R = rng(), K = rng() | 1 với mt19937_64 static
+```

@@ -17,19 +17,9 @@ typedef tuple<int, int, int> ti;
 #else
 #define dbg(x) 
 #endif
- 
+
 void solve() {
-    int n;
-    cin >> n;
-    stack<pii> stk;
-    stk.push({0, 0}); // sentinel: a_i >= 1
-    for(int i = 1; i <= n; i++) {
-        int x; cin >> x;
-        while(stk.top().first >= x) stk.pop();
-        cout << stk.top().second << ' ';
-        stk.push({x, i});
-    }
- 
+
 }
  
 int main() {
@@ -47,4 +37,3 @@ int main() {
     return 0;
 }
  
-// https://cses.fi/problemset/task/1645

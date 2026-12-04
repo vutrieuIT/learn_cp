@@ -54,7 +54,7 @@ Thời gian mục tiêu tính **từ file trống đến lúc nộp**, đối v�
 | 06 | Deque đơn điệu (min cửa sổ) | [CSES 3221 – Sliding Window Minimum](https://cses.fi/problemset/task/3221) | 5' | `06-monotonic-deque.cpp` | điều kiện bỏ phần tử đầu |
 | 07 | Lũy thừa nhanh, nghịch đảo, nCr | [CSES 1079 – Binomial Coefficients](https://cses.fi/problemset/task/1079) | 5' | `07-modint-ncr.cpp` | tính `inv` ngược từ `fact[MAX]` |
 | 08 | Sàng SPF, phân tích thừa số | [CSES 1713 – Counting Divisors](https://cses.fi/problemset/task/1713) | 4' | `08-sieve-spf.cpp` | quên `x > 1` khi dừng |
-| 31 | Custom hash cho `unordered_map` | [CSES 1640 – Sum of Two Values](https://cses.fi/problemset/task/1640) | 3' | `31-custom-hash.cpp` | quên `static` cho R; tra bằng `m[k]` thay vì `find` |
+| 31 | Custom hash cho `unordered_map` | [CSES 1640 – Sum of Two Values](https://cses.fi/problemset/task/1640) | 3' | `31-custom-hash.cpp` | quên `static` cho R; tra bằng `m[k]` thay vì `find`; cast `(T)(a)/b*c` làm K = 0 |
 
 ### Nhóm B – đồ thị, cây, cấu trúc dữ liệu cơ bản (học tuần 3–4)
 
@@ -119,7 +119,7 @@ Chép bảng này ra giấy hoặc Excel. Mỗi lần kata, ghi ngày và kết 
 | 07 | 2 | 29/11 ✓ (học) | 30/11 ✓ ≤4' | | | | 03/12 |
 | 03 | 2 | 30/11 ✓ (học) | 01/12 ✓ | | | | 04/12 |
 | 04 | 1 | 02/12 ✓ (học) | | | | | 03/12 |
-| 31 | 0 | | | | | | 03/12 (học) |
+| 31 | 1 | 04/12 ✓ (học) | | | | | 05/12 |
 | … | | | | | | | |
 
 ---
