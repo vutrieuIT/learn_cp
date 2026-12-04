@@ -18,18 +18,31 @@ typedef tuple<int, int, int> ti;
 #define dbg(x) 
 #endif
 
-// KATA 04
+// KATA 02
 void solve() {
-    int n, x; cin >> n >> x;
+    int n, t; cin >> n >> t;
     vi a(n);
     for(int& k : a) cin >> k;
-    ll cnt = 0, sum = 0;
-    for(int l = 0, r = 0; r < n; r++) {
-        sum += a[r];
-        while(sum > x) sum -= a[l++];
-        if(sum == x) cnt++;
+    auto check = [&](ll time) {
+        ll cnt = 0;
+        for(int& k : a) {
+            cnt += time / k;
+            if (cnt >= t) return true;
+        }
+        dbg(cnt);
+        dbg(time);
+        return false;
+    };
+    ll l = 0, r = 1ll * *min_element(a.begin(),a.end()) * t;
+    while(r-l>1){
+        ll m = l + (r-l)/2;
+        if(check(m)) {
+            r = m;
+        } else {
+            l = m;
+        }
     }
-    cout << cnt;
+    cout << r;
 }
  
 int main() {
