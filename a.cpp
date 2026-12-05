@@ -13,37 +13,35 @@ typedef tuple<int, int, int> ti;
 #define no "NO"
 
 #ifndef ONLINE_JUDGE
-#define dbg(x) cerr << #x << ":=" << x << endl;
+#define dbg(x) cerr << __LINE__ << "[" << #x << "] = " << x << endl;
 #else
 #define dbg(x) 
 #endif
 
-//https://codeforces.com/problemset/problem/1985/F
+//https://codeforces.com/problemset/problem/1948/D
 void solve() {
-    int n, h; 
-    cin >> h >> n;
-    vi a(n), c(n);
-    for(int& x : a) cin >> x;
-    for(int& x : c) cin >> x;
-    auto check = [&](ll m) {
-        m--;
-        ll cnt = 0;
-        for(int i = 0; i < n; i++) {
-            cnt += 1ll*(m / c[i] + 1) * a[i];
-            if (cnt >= h) return true;
-        }
-        return false;
+    string s;
+    cin >> s;
+    int res = 0;
+    auto equal = [&](int i, int j) {
+        return (s[i] == s[j]) || (s[i] == '?') || (s[j] == '?');
     };
-    ll l = 0, r = 1ll * *max_element(c.begin(), c.end()) * h;
-    while(r-l>1) {
-        ll m = l + (r-l)/2;
-        if(check(m)) {
-            r = m;
-        } else {
-            l = m;
+    int n = (int)s.size();
+    s = "#" + s;
+    dbg(s);
+    vector<vi> dp(n+1, vi(n+1, 0));
+    for(int i = 1; i <= n; i++) {
+        for(int hl = 1; hl < n; hl++) {
+            if (i + hl > n) continue;
+            if(equal(i, i + hl)) {
+                dp[i][i+hl] = dp[i-1][i+hl-1] + 1;
+            } else {
+                dp[i][i+hl] = 0;
+            }
+            if (dp[i][i+hl] >= hl) res = max(res, 2 * hl);
         }
     }
-    cout << r << endl;
+    cout << res << endl;
 }
  
 int main() {
@@ -60,15 +58,3 @@ int main() {
     }
     return 0;
 }
- 
-// https://codeforces.com/problemset/problem/1985/F
-// đề
-// 1. boss h máu
-// 2. có n vũ khí dame $a_i$, hồi chiêu $c_i$
-
-// tính thời gian nhỏ nhất tiêu diệt boss
-
-// phân tích
-// 1. ta thấy đơn điệu giừa thời gian và dame
-//     - nếu $t_i$ gây $d_i$ dame thì $t_{i+1}$ gây $d_{i+1} \ge d_i$ dame
-//     - => BS on answer

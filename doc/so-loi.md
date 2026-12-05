@@ -189,3 +189,19 @@ Lỗi của tôi: inv[MAX-1] = power(fact[MAX-1] - 1, MOD - 2) → trừ 1 thừ
 Bài học: nghịch đảo Fermat: inv(a) = a^(MOD-2) → chỉ số MŨ trừ 2, cơ số giữ nguyên;
          test nhanh C(5,3) = 10 trước khi nộp
 ```
+
+## 05/12/2026 – CF 1948D Tandem Repeats?
+
+```
+Bài: 1948D – Tandem Repeats? (insight DP đúng, thiết kế chi tiết lệch)
+Lỗi của tôi: định nghĩa dp[i][j] = độ dài khớp LIÊN TIẾP dài nhất kết thúc ở i, j (đúng)
+             nhưng công thức không bám định nghĩa:
+  1. + (s[i] == s[j]) không reset về 0 → đếm TỔNG số cặp khớp, không phải liên tiếp
+  2. ô dp[i][j] lại so 2 ký tự khác cặp (i, j) → lệch chỉ số
+  3. lấy đáp án dp >= l, trong khi dp đo MỘT NỬA → phải >= l/2
+  4. ràng buộc j = i + 2k, trong khi j − i = độ dài một nửa (lẻ cũng được)
+Dấu hiệu nhận ra: vừa viết xong transition / điều kiện lấy đáp án của DP
+Bài học: cần cẩn thận khi thiết kế DP, kiểm tra kỹ để không lệch khỏi insight:
+         đọc lại định nghĩa dp từng chữ, đối chiếu với transition, base, đáp án;
+         chạy tay 1 ví dụ có cặp KHÔNG khớp ở giữa (vd "axaya") trước khi code
+```
