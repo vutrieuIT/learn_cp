@@ -13,7 +13,7 @@ typedef tuple<int, int, int> ti;
 #define no "NO"
 
 #ifndef ONLINE_JUDGE
-#define dbg(x) cerr << __LINE__ << "[" << #x << "] = " << x << endl;
+#define dbg(x) cerr << __LINE__ << " [" << #x << "] = " << x << endl;
 #else
 #define dbg(x) 
 #endif
@@ -29,16 +29,11 @@ void solve() {
     int n = (int)s.size();
     s = "#" + s;
     dbg(s);
-    vector<vi> dp(n+1, vi(n+1, 0));
-    for(int i = 1; i <= n; i++) {
-        for(int hl = 1; hl < n; hl++) {
-            if (i + hl > n) continue;
-            if(equal(i, i + hl)) {
-                dp[i][i+hl] = dp[i-1][i+hl-1] + 1;
-            } else {
-                dp[i][i+hl] = 0;
-            }
-            if (dp[i][i+hl] >= hl) res = max(res, 2 * hl);
+    for (int d = 1; d <= n / 2; d++) {
+        int cnt = 0;
+        for(int i = 1; i + d <= n; i++) {
+            cnt = equal(i, i + d) ? cnt+1 : 0;
+            if (cnt >= d) res = max(res, 2 * d);
         }
     }
     cout << res << endl;
