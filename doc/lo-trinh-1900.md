@@ -145,7 +145,7 @@ Tuần 1–4 theo chủ đề; từ tuần 5 **trộn, không xem tag** (giống
 | ✓ [1872E – Data Structures Fan](https://codeforces.com/problemset/problem/1872/E) | 1500 | 23879 |
 | ✓ [1985F – Final Boss](https://codeforces.com/problemset/problem/1985/F) | 1500 | 21088 |
 | ✓ [1948D – Tandem Repeats?](https://codeforces.com/problemset/problem/1948/D) | 1700 | 13257 |
-| [1626C – Monsters And Spells](https://codeforces.com/problemset/problem/1626/C) | 1700 | 12139 |
+| ✓ [1626C – Monsters And Spells](https://codeforces.com/problemset/problem/1626/C) | 1700 | 12139 |
 | [1999G2 – Ruler (hard version)](https://codeforces.com/problemset/problem/1999/G2) | 1700 | 12022 |
 | [1548B – Integers Have Friends](https://codeforces.com/problemset/problem/1548/B) | 1800 | 12014 |
 
