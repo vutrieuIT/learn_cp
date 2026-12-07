@@ -205,3 +205,24 @@ Bài học: cần cẩn thận khi thiết kế DP, kiểm tra kỹ để không
          đọc lại định nghĩa dp từng chữ, đối chiếu với transition, base, đáp án;
          chạy tay 1 ví dụ có cặp KHÔNG khớp ở giữa (vd "axaya") trước khi code
 ```
+
+## 07/12/2026 – CF 1891C Smilo and Monsters
+
+```
+Bài: 1891C – Smilo and Monsters (WA, stress test bắt được)
+Lỗi của tôi: xử lý phần dư cuối: cnt += (pow+1)/2 + (pow&1)
+             → quên cộng lượt ulti; n = 1, a = [8] ra 4 thay vì 5
+Dấu hiệu nhận ra: công thức "đóng" cho phần dư / trường hợp cuối sau vòng lặp
+Bài học: liệt kê từng loại lượt (đánh thường, ulti) rồi mới cộng;
+         thử tay n = 1 với a nhỏ (1, 2, 3, 8) trước khi nộp
+```
+
+```
+Công cụ: stress.sh báo "Xong" nhưng thực chất không kiểm tra gì
+Lỗi của tôi: g++ trong Git Bash thoát mã 1 mà không in lỗi (PATH để /mingw64/bin
+             của Git trước MSYS2 → cc1plus nạp nhầm DLL) → script chạy .exe cũ
+             (gen cũ in số dính nhau "638368")
+Dấu hiệu nhận ra: sửa code mà kết quả chạy không đổi; xem in.txt thấy test lạ
+Bài học: stress.sh phải `export PATH=/c/msys64/ucrt64/bin:$PATH` và dừng khi
+         biên dịch lỗi (`|| exit 1`); luôn `cat in.txt` xem gen sinh đúng chưa
+```
