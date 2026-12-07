@@ -121,7 +121,7 @@ Tuần 1–4 theo chủ đề; từ tuần 5 **trộn, không xem tag** (giống
 | Bài | Rating | Số người giải |
 |---|---|---|
 | ✓ [1526C2 – Potions (Hard Version)](https://codeforces.com/problemset/problem/1526/C2) | 1600 | 33822 |
-| [1915F – Greetings](https://codeforces.com/problemset/problem/1915/F) | 1500 | 25092 |
+| ✓ [1915F – Greetings](https://codeforces.com/problemset/problem/1915/F) | 1500 | 25092 |
 | [1891C – Smilo and Monsters](https://codeforces.com/problemset/problem/1891/C) | 1500 | 22918 |
 | [1826D – Running Miles](https://codeforces.com/problemset/problem/1826/D) | 1700 | 16849 |
 | [1695C – Zero Path](https://codeforces.com/problemset/problem/1695/C) | 1700 | 15054 |
