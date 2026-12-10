@@ -13,6 +13,7 @@
 - Chứng minh bất đẳng thức → **thay số nhỏ kiểm tra dấu trước**.
 - Trước khi nộp: **xóa/comment hết `cerr`** (hoặc bọc trong `#ifndef ONLINE_JUDGE`). (29/11: TLE vì quên debug)
 - Binary search: **luôn dùng `while (r - l > 1)`** (xem mục Kiến thức rút ra). Khởi tạo `l`, `r` là 2 lính canh chắc chắn ở 2 phía.
+- Cộng/trừ có mod: **luôn có ngoặc** `(a + b) % MOD` (`%` ưu tiên hơn `+ -`). (10/12: WA CSES 1746)
 - Trong `check` có cộng dồn n số hạng → **dừng sớm khi đã đủ**, hoặc kiểm tra max(số hạng) × n < 9·10¹⁸.
 
 ---
@@ -225,4 +226,15 @@ Lỗi của tôi: g++ trong Git Bash thoát mã 1 mà không in lỗi (PATH đ�
 Dấu hiệu nhận ra: sửa code mà kết quả chạy không đổi; xem in.txt thấy test lạ
 Bài học: stress.sh phải `export PATH=/c/msys64/ucrt64/bin:$PATH` và dừng khi
          biên dịch lỗi (`|| exit 1`); luôn `cat in.txt` xem gen sinh đúng chưa
+```
+
+## 10/12/2026 – CSES 1746 Array Description
+
+```
+Bài: 1746 – Array Description (WA rồi AC)
+Lỗi của tôi: viết dp = dp + x % MOD → chỉ mod x, tổng không được mod
+             (% cùng mức với * /, cao hơn + -)
+Dấu hiệu nhận ra: biểu thức có cả + (hoặc -) và % MOD mà không có ngoặc
+Bài học: luôn viết (a + b) % MOD, ((a - b) % MOD + MOD) % MOD;
+         a * b % MOD thì đúng vì tính trái sang phải
 ```
