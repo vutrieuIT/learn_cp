@@ -79,7 +79,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 - [x] [1633 – Dice Combinations](https://cses.fi/problemset/task/1633)
 - [x] [1634 – Minimizing Coins](https://cses.fi/problemset/task/1634)
 - [x] [1636 – Coin Combinations II](https://cses.fi/problemset/task/1636)
-- [ ] [1158 – Book Shop](https://cses.fi/problemset/task/1158)
+- [x] [1158 – Book Shop](https://cses.fi/problemset/task/1158)
 - [ ] [1746 – Array Description](https://cses.fi/problemset/task/1746)
 - [ ] [1639 – Edit Distance](https://cses.fi/problemset/task/1639)
 - [ ] [1745 – Money Sums](https://cses.fi/problemset/task/1745)
