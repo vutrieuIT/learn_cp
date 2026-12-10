@@ -162,7 +162,7 @@ Tuần 1–4 theo chủ đề; từ tuần 5 **trộn, không xem tag** (giống
 
 | Bài | Rating | Số người giải |
 |---|---|---|
-| [1528A – Parsa's Humongous Tree](https://codeforces.com/problemset/problem/1528/A) | 1600 | 20860 |
+| ✓ [1528A – Parsa's Humongous Tree](https://codeforces.com/problemset/problem/1528/A) | 1600 | 20860 |
 | [1633D – Make Them Equal](https://codeforces.com/problemset/problem/1633/D) | 1600 | 20542 |
 | [1741E – Sending a Sequence Over the Network](https://codeforces.com/problemset/problem/1741/E) | 1600 | 19604 |
 | [1974E – Money Buys Happiness](https://codeforces.com/problemset/problem/1974/E) | 1800 | 12506 |
