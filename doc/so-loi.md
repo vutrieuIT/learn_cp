@@ -238,3 +238,17 @@ Dấu hiệu nhận ra: biểu thức có cả + (hoặc -) và % MOD mà không
 Bài học: luôn viết (a + b) % MOD, ((a - b) % MOD + MOD) % MOD;
          a * b % MOD thì đúng vì tính trái sang phải
 ```
+
+## 11/12/2026 – CSES 1097 Removal Game
+
+```
+Bài: 1097 – Removal Game (WA rồi AC)
+Lỗi của tôi: 1. transition dp[l][r] = max(dp[l+1][r] + a[l], ...) → quên lượt đối thủ
+             2. dp và prefix sum để int, tổng tới 5e3 · 1e9 = 5e12
+             3. vòng ngoài là l, vòng trong là độ dài → dùng ô chưa tính
+Dấu hiệu nhận ra: trò chơi 2 người lần lượt, tổng điểm cố định
+Bài học: dp[l][r] = điểm của người ĐANG ĐI; đối thủ được dp của đoạn còn lại,
+         mình được phần còn lại: S(l,r) - min(dp[l+1][r], dp[l][r-1]).
+         DP khoảng: vòng ngoài luôn là độ dài.
+         Tổng của n số ≤ 1e9 với n > 2 → long long ngay từ đầu
+```

@@ -84,7 +84,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 - [x] [1639 – Edit Distance](https://cses.fi/problemset/task/1639)
 - [x] [1745 – Money Sums](https://cses.fi/problemset/task/1745)
 - [x] [1093 – Two Sets II](https://cses.fi/problemset/task/1093)
-- [ ] [1097 – Removal Game](https://cses.fi/problemset/task/1097)
+- [x] [1097 – Removal Game](https://cses.fi/problemset/task/1097)
 - [ ] [1653 – Elevator Rides](https://cses.fi/problemset/task/1653)
 
 #### Tuần 4 – Graph, Tree, Range Query, Math
