@@ -1,3 +1,4 @@
 *.exe
 *.txt
-.vscode/analysis.md
+.vscode/
+analysis.md
