@@ -281,3 +281,18 @@ Dấu hiệu nhận ra: hỏi "đạt được đúng giá trị S?" + thay 1 ph
 Bài học: thử "giá trị trung gian rời rạc": tìm phép biến đổi nhỏ nhất giữa 2 lời giải
          (lật góc đường đi), nếu mỗi bước đổi ≤ bước chẵn lẻ → chỉ cần min và max
 ```
+
+## 15/12/2026 – CF 1633D Make Them Equal (WA)
+
+```
+Bài: 1633D – Make Them Equal
+Lỗi của tôi: 1. sinh bước nhảy i → i + j với MỌI j ≤ i/2, trong khi chỉ có j = ⌊i/x⌋
+                (⌊8/x⌋ không bao giờ bằng 3) → op quá nhỏ
+             2. đoán cận "tối đa 11 thao tác", thực tế 12
+             3. chặn i ≤ 500 vì nghĩ i + i/x ≤ 1000 ⇒ i ≤ 500 (sai: 600 + 300)
+Dấu hiệu nhận ra: tập bước nhảy dạng ⌊i/x⌋ → giá trị KHÔNG liên tục khi > √i;
+                  có hằng số cắt tỉa tự đoán trong code
+Bài học: sinh tập ⌊i/x⌋ bằng cách duyệt x, không duyệt thẳng kết quả;
+         hằng số cắt tỉa thì in max ra kiểm tra (hoặc tính bằng code), không đoán;
+         chặn ở ĐÍCH (i + add > LIM) chứ không chặn ở nguồn
+```
