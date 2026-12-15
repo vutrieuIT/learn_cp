@@ -15,6 +15,7 @@
 - Binary search: **luôn dùng `while (r - l > 1)`** (xem mục Kiến thức rút ra). Khởi tạo `l`, `r` là 2 lính canh chắc chắn ở 2 phía.
 - Cộng/trừ có mod: **luôn có ngoặc** `(a + b) % MOD` (`%` ưu tiên hơn `+ -`). (10/12: WA CSES 1746)
 - Trong `check` có cộng dồn n số hạng → **dừng sớm khi đã đủ**, hoặc kiểm tra max(số hạng) × n < 9·10¹⁸.
+- Kẹt một bài **quá 15–20'** mà chưa ra hướng → **đọc ngay 1–2 bài sau**. Thứ tự đề ≠ độ khó *với mình*. (11/12: kẹt C 47', D/E chỉ mất 15' mỗi bài)
 
 ---
 
@@ -237,4 +238,32 @@ Lỗi của tôi: viết dp = dp + x % MOD → chỉ mod x, tổng không đư�
 Dấu hiệu nhận ra: biểu thức có cả + (hoặc -) và % MOD mà không có ngoặc
 Bài học: luôn viết (a + b) % MOD, ((a - b) % MOD + MOD) % MOD;
          a * b % MOD thì đúng vì tính trái sang phải
+```
+
+## 11/12/2026 – Codeforces Div. 3 – contest 2295
+
+Kết quả: A–E (AC lúc 11' / 21' / 68' (+2) / 83' / 99'), penalty 302, rating −12.
+Vấn đề chính: **kẹt C ~47' và 2 WA**, kéo theo D, E bị trễ (D, E chỉ mất ~15' mỗi bài).
+
+```
+Bài: 2295C (chọn a[i] + x hoặc a[i] * x cho từng phần tử)
+Lỗi của tôi: 1. thấy đề tưởng DP, loay hoay truy vết ~30' → thực ra greedy là đủ
+             2. ngầm cho rằng a[i] * x luôn >= a[i] + x → WA 2 lần
+                (sai khi a[i] hoặc x nhỏ, vd bằng 1)
+Dấu hiệu nhận ra: mỗi phần tử có 2 lựa chọn, chỉ cần giữ ràng buộc với phần tử trước
+                  → thử greedy "chọn giá trị NHỎ NHẤT vẫn thỏa với giá trị trước" trước khi nghĩ DP
+Bài học: greedy chọn min hợp lệ phải TÍNH CẢ HAI phương án rồi so,
+         không giả định phép nào luôn lớn hơn; thử tay a[i] = 1, x = 1
+```
+
+## 13/12/2026 – CF 1695C Zero Path (cần editorial)
+
+```
+Bài: 1695C – Zero Path
+Thiếu: đã ghi được đoạn [l, r] giá trị ở mỗi ô nhưng không thấy tập giá trị
+       LIÊN TỤC theo bước 2 → không dám chỉ giữ min/max
+Dấu hiệu nhận ra: hỏi "đạt được đúng giá trị S?" + thay 1 phần của lời giải
+                  chỉ làm đáp án đổi ±1/±2
+Bài học: thử "giá trị trung gian rời rạc": tìm phép biến đổi nhỏ nhất giữa 2 lời giải
+         (lật góc đường đi), nếu mỗi bước đổi ≤ bước chẵn lẻ → chỉ cần min và max
 ```
