@@ -20,6 +20,7 @@ typedef tuple<int, int, int> ti;
 #define dbg(x) 
 #endif
 
+bool multi = 1;
 void solve() {
     int n, m, s;
     cin >> n >> m >> s;
@@ -72,7 +73,7 @@ int main() {
     freopen("./output.txt", "w", stdout);
 #endif
     int test = 1;
-    cin >> test;
+    if(multi) cin >> test;
     while(test--) {
         solve();
     }
