@@ -296,3 +296,16 @@ Bài học: sinh tập ⌊i/x⌋ bằng cách duyệt x, không duyệt thẳng 
          hằng số cắt tỉa thì in max ra kiểm tra (hoặc tính bằng code), không đoán;
          chặn ở ĐÍCH (i + add > LIM) chứ không chặn ở nguồn
 ```
+
+## 15/12/2026 – CF 1974E Money Buys Happiness (WA)
+
+```
+Bài: 1974E – Money Buys Happiness
+Lỗi của tôi: knapsack đổi chiều (dp[hạnh phúc] = min chi phí) đúng, nhưng chỉ kiểm tra
+             dp[j] ≤ (m−1)·x Ở CUỐI → coi như dùng tiền tương lai mua món tháng trước
+Dấu hiệu nhận ra: ràng buộc phụ thuộc thời điểm / tiền tố ("đến bước i chỉ có (i−1)·x"),
+                  trong khi trạng thái dp chỉ nhớ TỔNG, không nhớ chi vào lúc nào
+Bài học: ràng buộc của bước nào → kiểm tra ngay trong bước chuyển của bước đó;
+         kiểm tra ở cuối chỉ đúng khi ràng buộc chỉ phụ thuộc trạng thái cuối
+         (giữ min chi phí là đủ vì giới hạn tiền chỉ tăng dần → chi ít hơn luôn trội)
+```
