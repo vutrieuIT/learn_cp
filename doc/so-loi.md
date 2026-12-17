@@ -309,3 +309,14 @@ Bài học: ràng buộc của bước nào → kiểm tra ngay trong bước ch
          kiểm tra ở cuối chỉ đúng khi ràng buộc chỉ phụ thuộc trạng thái cuối
          (giữ min chi phí là đủ vì giới hạn tiền chỉ tăng dần → chi ít hơn luôn trội)
 ```
+
+## 17/12/2026 – Kata 31 Custom hash (trượt lần nộp đầu)
+
+```
+Bài: 1641 – Sum of Three Values (làm lại bằng unordered_map)
+Lỗi của tôi: viết struct chash nhưng khai báo unordered_map<int, vi> → vẫn dùng std::hash
+Dấu hiệu nhận ra: có struct hash trong code mà biên dịch không báo gì
+                  (struct không dùng tới thì g++ -Wall -Wextra vẫn im lặng)
+Bài học: viết xong chash → khai báo map ngay với tham số thứ 3:
+         unordered_map<K, V, chash>; trước khi nộp tìm "chash" phải thấy ≥ 2 chỗ
+```

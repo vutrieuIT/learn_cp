@@ -185,7 +185,7 @@ Tuần 1–4 theo chủ đề; từ tuần 5 **trộn, không xem tag** (giống
 
 | Bài | Rating | Số người giải |
 |---|---|---|
-| [1833E – Round Dance](https://codeforces.com/problemset/problem/1833/E) | 1600 | 20480 |
+| ✓ [1833E – Round Dance](https://codeforces.com/problemset/problem/1833/E) | 1600 | 20480 |
 | [1702E – Split Into Two Sets](https://codeforces.com/problemset/problem/1702/E) | 1600 | 19728 |
 | [2063C – Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | 1600 | 15692 |
 | [1620E – Replace the Numbers](https://codeforces.com/problemset/problem/1620/E) | 1900 | 10364 |

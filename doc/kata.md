@@ -54,7 +54,7 @@ Thời gian mục tiêu tính **từ file trống đến lúc nộp**, đối v�
 | 06 | Deque đơn điệu (min cửa sổ) | [CSES 3221 – Sliding Window Minimum](https://cses.fi/problemset/task/3221) | 5' | `06-monotonic-deque.cpp` | điều kiện bỏ phần tử đầu |
 | 07 | Lũy thừa nhanh, nghịch đảo, nCr | [CSES 1079 – Binomial Coefficients](https://cses.fi/problemset/task/1079) | 5' | `07-modint-ncr.cpp` | tính `inv` ngược từ `fact[MAX]`; `power(fact[MAX-1], MOD-2)`, KHÔNG trừ 1 |
 | 08 | Sàng SPF, phân tích thừa số | [CSES 1713 – Counting Divisors](https://cses.fi/problemset/task/1713) | 4' | `08-sieve-spf.cpp` | quên `x > 1` khi dừng |
-| 31 | Custom hash cho `unordered_map` | [CSES 1640 – Sum of Two Values](https://cses.fi/problemset/task/1640) | 3' | `31-custom-hash.cpp` | quên `static` cho R; tra bằng `m[k]` thay vì `find`; cast `(T)(a)/b*c` làm K = 0 |
+| 31 | Custom hash cho `unordered_map` | [CSES 1641 – Sum of Three Values](https://cses.fi/problemset/task/1641) | 5' | `31-custom-hash.cpp` | quên truyền `chash` vào `unordered_map<K, V, chash>`; quên `static` cho R; tra bằng `m[k]` thay vì `find`; cast `(T)(a)/b*c` làm K = 0 |
 
 ### Nhóm B – đồ thị, cây, cấu trúc dữ liệu cơ bản (học tuần 3–4)
 
@@ -116,10 +116,10 @@ Chép bảng này ra giấy hoặc Excel. Mỗi lần kata, ghi ngày và kết 
 |---|---|---|---|---|---|---|---|
 | 01 | 4 | 30/11 ✓ (học) | 02/12 ✓ | 06/12 ✓ | 13/12 ✓ | | 12/01 |
 | 02 | 4 | 29/11 ✓ (học) | 30/11 ✓ 4' | 04/12 ✓ | 11/12 ✓ | | 10/01 |
-| 07 | 3 | 29/11 ✓ (học) | 30/11 ✓ ≤4' | 04/12 ✗ 4' (power(fact-1)) | 06/12 ✗ (vòng inv bắt đầu i = MAX_N, tràn mảng) | 07/12 ✓; 10/12 ✓ | 17/12 |
+| 07 | 4 | 29/11 ✓ (học) | 30/11 ✓ ≤4' | 04/12 ✗ 4' (power(fact-1)) | 06/12 ✗ (vòng inv bắt đầu i = MAX_N, tràn mảng) | 07/12 ✓; 10/12 ✓; 17/12 ✓ | 16/01 |
 | 03 | 4 | 30/11 ✓ (học) | 01/12 ✓ | 06/12 ✓ | 13/12 ✓ | | 12/01 |
 | 04 | 4 | 02/12 ✓ (học) | 04/12 ✓ | 07/12 ✓ | 15/12 ✓ | | 14/01 |
-| 31 | 3 | 04/12 ✓ (học) | 06/12 ✓ | 09/12 ✓ | | | 16/12 |
+| 31 | 1 | 04/12 ✓ (học) | 06/12 ✓ | 09/12 ✓ | 17/12 ✗ (quên truyền `chash` vào `unordered_map`) | | 18/12 |
 | 05 | 3 | 07/12 ✓ (học) | 08/12 ✓ | 11/12 ✓ | | | 18/12 |
 | 06 | 3 | 08/12 ✓ (học) | 09/12 ✓ | 13/12 ✓ | | | 20/12 |
 | 08 | 3 | 09/12 ✓ (học) | 10/12 ✓ | 13/12 ✓ | | | 20/12 |
