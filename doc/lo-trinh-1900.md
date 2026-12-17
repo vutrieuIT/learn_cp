@@ -89,7 +89,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 
 #### Tuần 4 – Graph, Tree, Range Query, Math
 
-- [ ] [1192 – Counting Rooms](https://cses.fi/problemset/task/1192)
+- [x] [1192 – Counting Rooms](https://cses.fi/problemset/task/1192)
 - [ ] [1667 – Message Route](https://cses.fi/problemset/task/1667)
 - [ ] [1668 – Building Teams](https://cses.fi/problemset/task/1668)
 - [ ] [1669 – Round Trip](https://cses.fi/problemset/task/1669)
@@ -186,7 +186,7 @@ Tuần 1–4 theo chủ đề; từ tuần 5 **trộn, không xem tag** (giống
 | Bài | Rating | Số người giải |
 |---|---|---|
 | ✓ [1833E – Round Dance](https://codeforces.com/problemset/problem/1833/E) | 1600 | 20480 |
-| [1702E – Split Into Two Sets](https://codeforces.com/problemset/problem/1702/E) | 1600 | 19728 |
+| ✓ [1702E – Split Into Two Sets](https://codeforces.com/problemset/problem/1702/E) | 1600 | 19728 |
 | [2063C – Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | 1600 | 15692 |
 | [1620E – Replace the Numbers](https://codeforces.com/problemset/problem/1620/E) | 1900 | 10364 |
 | [2014E – Rendez-vous de Marian et Robin](https://codeforces.com/problemset/problem/2014/E) | 1800 | 9906 |

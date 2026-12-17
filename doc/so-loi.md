@@ -320,3 +320,15 @@ Dấu hiệu nhận ra: có struct hash trong code mà biên dịch không báo 
 Bài học: viết xong chash → khai báo map ngay với tham số thứ 3:
          unordered_map<K, V, chash>; trước khi nộp tìm "chash" phải thấy ≥ 2 chỗ
 ```
+
+## 17/12/2026 – CF 1702E Split Into Two Sets (WA)
+
+```
+Bài: 1702E – Split Into Two Sets
+Lỗi của tôi: chỉ kiểm tra chu trình lẻ và a == b, quên số xuất hiện > 2 lần
+             (3 domino cùng chứa một số → chia 2 tập kiểu gì cũng trùng)
+Dấu hiệu nhận ra: chia đồ vào k nhóm, mỗi nhóm không được trùng
+                  → mỗi giá trị xuất hiện tối đa k lần (nguyên lý Dirichlet)
+Bài học: trước khi dùng tính chất của cấu trúc (mọi bậc ≤ 2 → chu trình), hỏi
+         "đề có đảm bảo điều đó không?"; không thì phải tự kiểm tra và in NO
+```
