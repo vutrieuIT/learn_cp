@@ -90,8 +90,8 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 #### Tuần 4 – Graph, Tree, Range Query, Math
 
 - [x] [1192 – Counting Rooms](https://cses.fi/problemset/task/1192)
-- [ ] [1667 – Message Route](https://cses.fi/problemset/task/1667)
-- [ ] [1668 – Building Teams](https://cses.fi/problemset/task/1668)
+- [x] [1667 – Message Route](https://cses.fi/problemset/task/1667)
+- [x] [1668 – Building Teams](https://cses.fi/problemset/task/1668)
 - [ ] [1669 – Round Trip](https://cses.fi/problemset/task/1669)
 - [ ] [1671 – Shortest Routes I](https://cses.fi/problemset/task/1671)
 - [ ] [1672 – Shortest Routes II](https://cses.fi/problemset/task/1672)
