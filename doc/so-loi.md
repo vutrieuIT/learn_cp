@@ -332,3 +332,16 @@ Dấu hiệu nhận ra: chia đồ vào k nhóm, mỗi nhóm không được tr�
 Bài học: trước khi dùng tính chất của cấu trúc (mọi bậc ≤ 2 → chu trình), hỏi
          "đề có đảm bảo điều đó không?"; không thì phải tự kiểm tra và in NO
 ```
+
+## 21/12/2026 – CSES 1669 Round Trip (WA)
+
+```
+Bài: 1669 – Round Trip
+Lỗi của tôi: phát hiện cạnh ngược (u, v) nhưng chỉ lưu v, rồi đi lên p[] từ v
+             → không có đích dừng, đi quá chu trình xuống phần "đuôi" tới gốc
+             (phản ví dụ: 1-2, 2-3, 3-4, 4-2 → in 4 3 2 1 4)
+Dấu hiệu nhận ra: dựng đường đi / chu trình bằng mảng cha p[]
+Bài học: đi lên theo p[] luôn cần 2 đầu: điểm XUẤT PHÁT (đỉnh sâu) và điểm DỪNG
+         (đỉnh nông); cạnh ngược (u, v) → lưu cả hai, đi u → p[u] → … → v.
+         Thử tay trên đồ thị "chu trình + đuôi" trước khi nộp
+```
