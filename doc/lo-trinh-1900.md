@@ -94,7 +94,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 - [x] [1668 – Building Teams](https://cses.fi/problemset/task/1668)
 - [x] [1669 – Round Trip](https://cses.fi/problemset/task/1669)
 - [x] [1671 – Shortest Routes I](https://cses.fi/problemset/task/1671)
-- [ ] [1672 – Shortest Routes II](https://cses.fi/problemset/task/1672)
+- [x] [1672 – Shortest Routes II](https://cses.fi/problemset/task/1672)
 - [ ] [1679 – Course Schedule](https://cses.fi/problemset/task/1679)
 - [ ] [1680 – Longest Flight Route](https://cses.fi/problemset/task/1680)
 - [ ] [1675 – Road Reparation](https://cses.fi/problemset/task/1675)

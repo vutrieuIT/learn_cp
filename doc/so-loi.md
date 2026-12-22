@@ -345,3 +345,15 @@ Bài học: đi lên theo p[] luôn cần 2 đầu: điểm XUẤT PHÁT (đỉn
          (đỉnh nông); cạnh ngược (u, v) → lưu cả hai, đi u → p[u] → … → v.
          Thử tay trên đồ thị "chu trình + đuôi" trước khi nộp
 ```
+
+## 22/12/2026 – CSES 1672 Shortest Routes II (WA)
+
+```
+Bài: 1672 – Shortest Routes II
+Lỗi của tôi: đọc cạnh bằng g[a][b] = c → cạnh song song đọc sau đè cạnh trước
+             (1-2 nặng 3 rồi 1-2 nặng 5 → còn 5)
+Dấu hiệu nhận ra: lưu đồ thị bằng MA TRẬN KỀ (hoặc map theo cặp đỉnh)
+Bài học: đề không nói "mỗi cặp tối đa 1 cạnh" → coi như có cạnh song song;
+         ma trận kề luôn viết g[a][b] = min(g[a][b], c). Danh sách kề thì không
+         bị lỗi này vì giữ hết các cạnh
+```
