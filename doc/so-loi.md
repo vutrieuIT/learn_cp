@@ -357,3 +357,19 @@ Bài học: đề không nói "mỗi cặp tối đa 1 cạnh" → coi như có 
          ma trận kề luôn viết g[a][b] = min(g[a][b], c). Danh sách kề thì không
          bị lỗi này vì giữ hết các cạnh
 ```
+
+## 24/12/2026 – CSES 1680 Longest Flight Route (WA, TLE)
+
+```
+Bài: 1680 – Longest Flight Route
+Lỗi của tôi: 1. mọi đỉnh đều khởi tạo -1e9, kể cả đỉnh 1 → đường đi bắt đầu từ
+                đỉnh khác vẫn được tính; kiểm tra IMPOSSIBLE bằng "n có cha"
+             2. vòng for ngoài đẩy đỉnh i vào queue mà không kiểm tra bậc vào = 0
+                → đỉnh được xét khi các đỉnh trước nó chưa xong
+             (TLE: chưa rõ nguyên nhân, không tái hiện được trên bản lưu lại)
+Dấu hiệu nhận ra: đường đi dài nhất / đếm đường TỪ MỘT ĐỈNH NGUỒN trên DAG
+Bài học: chỉ nguồn có dist = 0, còn lại -INF; đến được hay không thì hỏi dist[n] < 0,
+         không hỏi "n có cha";
+         topo sort: MỌI chỗ push vào queue đều phải có điều kiện bậc vào = 0.
+         Viết xong thì đối chiếu từng ý trong phân tích với từng dòng code
+```
