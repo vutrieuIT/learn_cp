@@ -97,7 +97,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 - [x] [1672 – Shortest Routes II](https://cses.fi/problemset/task/1672)
 - [x] [1679 – Course Schedule](https://cses.fi/problemset/task/1679)
 - [x] [1680 – Longest Flight Route](https://cses.fi/problemset/task/1680)
-- [ ] [1675 – Road Reparation](https://cses.fi/problemset/task/1675)
+- [x] [1675 – Road Reparation](https://cses.fi/problemset/task/1675)
 - [ ] [1674 – Subordinates](https://cses.fi/problemset/task/1674)
 - [ ] [1131 – Tree Diameter](https://cses.fi/problemset/task/1131)
 - [ ] [1132 – Tree Distances I](https://cses.fi/problemset/task/1132)
@@ -187,7 +187,7 @@ Tuần 1–4 theo chủ đề; từ tuần 5 **trộn, không xem tag** (giống
 |---|---|---|
 | ✓ [1833E – Round Dance](https://codeforces.com/problemset/problem/1833/E) | 1600 | 20480 |
 | ✓ [1702E – Split Into Two Sets](https://codeforces.com/problemset/problem/1702/E) | 1600 | 19728 |
-| [2063C – Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | 1600 | 15692 |
+| ✓ [2063C – Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | 1600 | 15692 |
 | [1620E – Replace the Numbers](https://codeforces.com/problemset/problem/1620/E) | 1900 | 10364 |
 | [2014E – Rendez-vous de Marian et Robin](https://codeforces.com/problemset/problem/2014/E) | 1800 | 9906 |
 | [1768D – Lucky Permutation](https://codeforces.com/problemset/problem/1768/D) | 1800 | 9607 |

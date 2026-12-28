@@ -373,3 +373,16 @@ Bài học: chỉ nguồn có dist = 0, còn lại -INF; đến được hay kh�
          topo sort: MỌI chỗ push vào queue đều phải có điều kiện bậc vào = 0.
          Viết xong thì đối chiếu từng ý trong phân tích với từng dòng code
 ```
+
+## 28/12/2026 – CF 2063C Remove Exactly Two (WA)
+
+```
+Bài: 2063C – Remove Exactly Two
+Lỗi của tôi: chỉ xét 3 đỉnh bậc lớn nhất; chứng minh dựa vào "3 đỉnh luôn có 1 cặp
+             không kề" nhưng cặp đó có thể không chứa đỉnh lớn nhất
+Dấu hiệu nhận ra: chọn 1 CẶP tối ưu, giá trị phụ thuộc quan hệ giữa hai phần tử (kề / không kề)
+Bài học: đừng chốt trước top k ứng viên cho cả hai; cố định phần tử thứ nhất rồi tìm
+         phần tử thứ hai tốt nhất. "Không kề u": đi trên danh sách đã sort, bỏ qua hàng xóm,
+         gặp đỉnh hợp lệ thì break → tổng số bước = tổng bậc = O(n).
+         Có nhiều phần tử BẰNG NHAU ở ranh giới top k → thử phản ví dụ ngay chỗ đó
+```
