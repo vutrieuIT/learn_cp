@@ -98,7 +98,7 @@ Bài kinh điển, mỗi bài dạy đúng 1 kỹ thuật. Đây là nơi viết
 - [x] [1679 – Course Schedule](https://cses.fi/problemset/task/1679)
 - [x] [1680 – Longest Flight Route](https://cses.fi/problemset/task/1680)
 - [x] [1675 – Road Reparation](https://cses.fi/problemset/task/1675)
-- [ ] [1674 – Subordinates](https://cses.fi/problemset/task/1674)
+- [x] [1674 – Subordinates](https://cses.fi/problemset/task/1674)
 - [ ] [1131 – Tree Diameter](https://cses.fi/problemset/task/1131)
 - [ ] [1132 – Tree Distances I](https://cses.fi/problemset/task/1132)
 - [ ] [1687 – Company Queries I](https://cses.fi/problemset/task/1687)

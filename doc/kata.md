@@ -129,6 +129,7 @@ Chép bảng này ra giấy hoặc Excel. Mỗi lần kata, ghi ngày và kết 
 | 13 | 3 | 22/12 ✓ (học, qua CSES 1679) | 23/12 ✓ | 28/12 ✓ | | | 04/01 |
 | 10 | 2 | 28/12 ✓ (học, qua CSES 1675) | 29/12 ✓ | | | | 01/01 |
 | 12 | 1 | 29/12 ✓ (học; chốt `dist` lúc pop, lần sau cập nhật ngay lúc push) | | | | | 30/12 |
+| 16 | 1 | 29/12 ✓ (học, qua CSES 1674, bản đệ quy) | | | | | 30/12 |
 | … | | | | | | | |
 
 ---
